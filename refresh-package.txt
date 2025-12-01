@@ -1,0 +1,13 @@
+pip cache purge
+
+deactivate
+
+rm -rf venv
+
+python -m venv venv
+
+source venv/bin/activate
+
+pip install langchain-google-genai langchain-pinecone pinecone-client langchain-community python-dotenv sentence-transformers ddgs beautifulsoup4 requests textstat
+pip install langchain-huggingface
+pip install transformers torch
